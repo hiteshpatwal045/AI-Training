@@ -59,14 +59,26 @@
 
 
 
+#==================================
+# Topic - zip
+#==================================
+
 
 # b = ["Hitesh","Singh","Patwal"]
 # a = [1,2,3]
 # c = ["A01","A02","A03"]
 
-# res = zip(a,b,c)
-# print(list(res))
+# res = dict(zip(a,zip(b,c)))
+# # print(list(res))
+# print(res)
 
 
+# for i,j,k in zip(a,b,c):
+#     print(i,j,k)
+
+
+#==================================
+# Topic - List Comprehension
+#==================================
 
 
