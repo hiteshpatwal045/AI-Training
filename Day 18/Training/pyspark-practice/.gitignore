@@ -1,0 +1,70 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / Packaging
+build/
+dist/
+*.egg-info/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# PySpark / Spark
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Logs
+*.log
+
+# Environment Variables
+.env
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Test / Coverage
+.coverage
+.pytest_cache/
+htmlcov/
+
+# MyPy
+.mypy_cache/
+
+# Ruff
+.ruff_cache/
+
+# Data Files (optional)
+*.csv
+*.parquet
+*.json
+
+# Database Files (optional)
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary Files
+temp/
+tmp/
+*.tmp
+
+# Jupyter Runtime
+.jupyter/
+
+# IDEs
+.idea/
+
+# Python Version Manager
+.python-version
