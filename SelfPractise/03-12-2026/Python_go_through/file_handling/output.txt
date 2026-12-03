@@ -1,0 +1,3 @@
+0. ...
+1. Writing to file
+2. This is Python language
